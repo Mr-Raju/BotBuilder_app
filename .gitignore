@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build
+dist/
+dist-electron/
+release/
+*.tsbuildinfo
+
+# Logs & debug
+npm-debug.log*
+.DS_Store
+
+# Env
+.env
+.env.*
+
+# IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Electron
+out/
