@@ -20,5 +20,9 @@ npm-debug.log*
 .vscode/*
 !.vscode/extensions.json
 
+# Python
+__pycache__/
+*.pyc
+
 # Electron
 out/
